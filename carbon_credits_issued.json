@@ -1,0 +1,650 @@
+[
+  {
+    "verified": true,
+    "country": "Afghanistan",
+    "year": 2021,
+    "reduction_tons": 5.768037411285919,
+    "reduction_percent": 32.6944575136809,
+    "credits": 0.005768037411285919
+  },
+  {
+    "verified": true,
+    "country": "Albania",
+    "year": 2021,
+    "reduction_tons": 8.726522524386455,
+    "reduction_percent": 65.3886068144508,
+    "credits": 0.008726522524386455
+  },
+  {
+    "verified": true,
+    "country": "Angola",
+    "year": 2021,
+    "reduction_tons": 4.325227178943134,
+    "reduction_percent": 16.83757621401482,
+    "credits": 0.004325227178943134
+  },
+  {
+    "verified": true,
+    "country": "Armenia",
+    "year": 2021,
+    "reduction_tons": 7.956506337183899,
+    "reduction_percent": 53.89655321396282,
+    "credits": 0.0079565063371839
+  },
+  {
+    "verified": true,
+    "country": "Australia",
+    "year": 2021,
+    "reduction_tons": 37.92727785437205,
+    "reduction_percent": 8.83849442572761,
+    "credits": 0.03792727785437205
+  },
+  {
+    "verified": true,
+    "country": "Bahamas",
+    "year": 1982,
+    "reduction_tons": 13.411795682117736,
+    "reduction_percent": 85.58746300838575,
+    "credits": 0.013411795682117736
+  },
+  {
+    "verified": true,
+    "country": "Barbados",
+    "year": 2021,
+    "reduction_tons": 12.795762518980283,
+    "reduction_percent": 91.91655868486096,
+    "credits": 0.012795762518980283
+  },
+  {
+    "verified": true,
+    "country": "Benin",
+    "year": 2021,
+    "reduction_tons": 7.470591639262514,
+    "reduction_percent": 49.06339240933571,
+    "credits": 0.007470591639262514
+  },
+  {
+    "verified": true,
+    "country": "Bhutan",
+    "year": 2021,
+    "reduction_tons": 12.692549221587294,
+    "reduction_percent": 89.29212057662613,
+    "credits": 0.012692549221587295
+  },
+  {
+    "verified": true,
+    "country": "Bosnia and Herzegovina",
+    "year": 2021,
+    "reduction_tons": 10.81439994728123,
+    "reduction_percent": 44.35637652513647,
+    "credits": 0.01081439994728123
+  },
+  {
+    "verified": true,
+    "country": "Botswana",
+    "year": 2018,
+    "reduction_tons": 9.873965859796275,
+    "reduction_percent": 56.818034865225165,
+    "credits": 0.009873965859796276
+  },
+  {
+    "verified": true,
+    "country": "Brunei Darussalam",
+    "year": 2021,
+    "reduction_tons": 8.806683706403549,
+    "reduction_percent": 45.660761907581545,
+    "credits": 0.00880668370640355
+  },
+  {
+    "verified": true,
+    "country": "Burundi",
+    "year": 2021,
+    "reduction_tons": 12.941335117815036,
+    "reduction_percent": 94.91788437383357,
+    "credits": 0.012941335117815037
+  },
+  {
+    "verified": true,
+    "country": "Cambodia",
+    "year": 2021,
+    "reduction_tons": 6.7425337549443825,
+    "reduction_percent": 26.163126319241986,
+    "credits": 0.006742533754944382
+  },
+  {
+    "verified": true,
+    "country": "Chad",
+    "year": 2021,
+    "reduction_tons": 14.367144236931024,
+    "reduction_percent": 88.10381678922757,
+    "credits": 0.014367144236931024
+  },
+  {
+    "verified": true,
+    "country": "Congo",
+    "year": 2021,
+    "reduction_tons": 10.05423457709617,
+    "reduction_percent": 57.39175804081257,
+    "credits": 0.01005423457709617
+  },
+  {
+    "verified": true,
+    "country": "Costa Rica",
+    "year": 2017,
+    "reduction_tons": 9.73509061268782,
+    "reduction_percent": 54.285511596677964,
+    "credits": 0.00973509061268782
+  },
+  {
+    "verified": true,
+    "country": "C\u00f4te d'Ivoire",
+    "year": 2021,
+    "reduction_tons": 8.28514947423698,
+    "reduction_percent": 41.44275656793382,
+    "credits": 0.00828514947423698
+  },
+  {
+    "verified": true,
+    "country": "Croatia",
+    "year": 2021,
+    "reduction_tons": 1.7486619836195025,
+    "reduction_percent": 8.990497819175605,
+    "credits": 0.0017486619836195026
+  },
+  {
+    "verified": true,
+    "country": "Cyprus",
+    "year": 2021,
+    "reduction_tons": 7.043595885878435,
+    "reduction_percent": 48.09879324629026,
+    "credits": 0.007043595885878435
+  },
+  {
+    "verified": true,
+    "country": "Democratic Republic of the Congo",
+    "year": 2015,
+    "reduction_tons": 13.55625604038525,
+    "reduction_percent": 82.91822608563584,
+    "credits": 0.01355625604038525
+  },
+  {
+    "verified": true,
+    "country": "El Salvador",
+    "year": 2021,
+    "reduction_tons": 9.73251225447055,
+    "reduction_percent": 57.463375273976894,
+    "credits": 0.00973251225447055
+  },
+  {
+    "verified": true,
+    "country": "Equatorial Guinea",
+    "year": 2021,
+    "reduction_tons": 11.320106811659397,
+    "reduction_percent": 68.42054265393077,
+    "credits": 0.011320106811659396
+  },
+  {
+    "verified": true,
+    "country": "Estonia",
+    "year": 2021,
+    "reduction_tons": 4.719920838528633,
+    "reduction_percent": 31.115689471101955,
+    "credits": 0.0047199208385286335
+  },
+  {
+    "verified": true,
+    "country": "Ethiopia",
+    "year": 2021,
+    "reduction_tons": 6.4599442928639235,
+    "reduction_percent": 26.636203609129932,
+    "credits": 0.006459944292863924
+  },
+  {
+    "verified": true,
+    "country": "Fiji",
+    "year": 2000,
+    "reduction_tons": 12.911220096506021,
+    "reduction_percent": 94.06347282550395,
+    "credits": 0.012911220096506021
+  },
+  {
+    "verified": true,
+    "country": "French West Africa",
+    "year": 1957,
+    "reduction_tons": 12.62729871312442,
+    "reduction_percent": 90.00221433789493,
+    "credits": 0.01262729871312442
+  },
+  {
+    "verified": true,
+    "country": "Gabon",
+    "year": 2021,
+    "reduction_tons": 10.754709958849325,
+    "reduction_percent": 65.30994022066311,
+    "credits": 0.010754709958849326
+  },
+  {
+    "verified": true,
+    "country": "Georgia",
+    "year": 2021,
+    "reduction_tons": 5.67159306844948,
+    "reduction_percent": 33.99952513053309,
+    "credits": 0.00567159306844948
+  },
+  {
+    "verified": true,
+    "country": "Ghana",
+    "year": 2021,
+    "reduction_tons": 4.16808817943712,
+    "reduction_percent": 16.357703022391913,
+    "credits": 0.00416808817943712
+  },
+  {
+    "verified": true,
+    "country": "Guatemala",
+    "year": 2021,
+    "reduction_tons": 3.1503658269961505,
+    "reduction_percent": 13.418676928182544,
+    "credits": 0.0031503658269961504
+  },
+  {
+    "verified": true,
+    "country": "Guyana",
+    "year": 2021,
+    "reduction_tons": 14.3148314583154,
+    "reduction_percent": 82.25658347067814,
+    "credits": 0.0143148314583154
+  },
+  {
+    "verified": true,
+    "country": "Haiti",
+    "year": 1992,
+    "reduction_tons": 12.931694973584767,
+    "reduction_percent": 93.57085346996887,
+    "credits": 0.012931694973584767
+  },
+  {
+    "verified": true,
+    "country": "Honduras",
+    "year": 2017,
+    "reduction_tons": 8.760529181298182,
+    "reduction_percent": 46.127433543360105,
+    "credits": 0.008760529181298183
+  },
+  {
+    "verified": true,
+    "country": "Iceland",
+    "year": 2021,
+    "reduction_tons": 9.005703787604515,
+    "reduction_percent": 72.74004877685998,
+    "credits": 0.009005703787604515
+  },
+  {
+    "verified": true,
+    "country": "Jamaica",
+    "year": 2021,
+    "reduction_tons": 7.43786443876531,
+    "reduction_percent": 49.16748711832237,
+    "credits": 0.0074378644387653094
+  },
+  {
+    "verified": true,
+    "country": "Kazakhstan",
+    "year": 2021,
+    "reduction_tons": 27.939613194751985,
+    "reduction_percent": 9.171863740239267,
+    "credits": 0.027939613194751984
+  },
+  {
+    "verified": true,
+    "country": "Kenya",
+    "year": 2021,
+    "reduction_tons": 4.965391424793438,
+    "reduction_percent": 19.98885921231856,
+    "credits": 0.004965391424793438
+  },
+  {
+    "verified": true,
+    "country": "Kosovo",
+    "year": 2021,
+    "reduction_tons": 12.978318872507444,
+    "reduction_percent": 69.69094164796074,
+    "credits": 0.012978318872507444
+  },
+  {
+    "verified": true,
+    "country": "Kyrgyzstan",
+    "year": 2021,
+    "reduction_tons": 6.6547397573850535,
+    "reduction_percent": 41.68894408287762,
+    "credits": 0.006654739757385054
+  },
+  {
+    "verified": true,
+    "country": "Laos",
+    "year": 2021,
+    "reduction_tons": 5.663709717987491,
+    "reduction_percent": 21.42000981949993,
+    "credits": 0.005663709717987491
+  },
+  {
+    "verified": true,
+    "country": "Latvia",
+    "year": 2021,
+    "reduction_tons": 6.489905834338348,
+    "reduction_percent": 47.17831708719267,
+    "credits": 0.006489905834338348
+  },
+  {
+    "verified": true,
+    "country": "Lebanon",
+    "year": 2021,
+    "reduction_tons": 4.188710962231578,
+    "reduction_percent": 14.37068315462398,
+    "credits": 0.004188710962231578
+  },
+  {
+    "verified": true,
+    "country": "Liechtenstein",
+    "year": 2011,
+    "reduction_tons": 11.763631888199031,
+    "reduction_percent": 98.51946505661151,
+    "credits": 0.011763631888199032
+  },
+  {
+    "verified": true,
+    "country": "Lithuania",
+    "year": 2021,
+    "reduction_tons": 3.570135867628885,
+    "reduction_percent": 20.458090759234388,
+    "credits": 0.003570135867628885
+  },
+  {
+    "verified": true,
+    "country": "Luxembourg",
+    "year": 2021,
+    "reduction_tons": 6.397843832759319,
+    "reduction_percent": 43.36815934336188,
+    "credits": 0.006397843832759319
+  },
+  {
+    "verified": true,
+    "country": "Macao",
+    "year": 2015,
+    "reduction_tons": 12.746379044014208,
+    "reduction_percent": 86.44509235545961,
+    "credits": 0.012746379044014208
+  },
+  {
+    "verified": true,
+    "country": "North Macedonia",
+    "year": 2021,
+    "reduction_tons": 8.138548853078634,
+    "reduction_percent": 54.292822528990236,
+    "credits": 0.008138548853078634
+  },
+  {
+    "verified": true,
+    "country": "Madagascar",
+    "year": 2021,
+    "reduction_tons": 11.237628084333437,
+    "reduction_percent": 72.5851980532458,
+    "credits": 0.011237628084333437
+  },
+  {
+    "verified": true,
+    "country": "Malawi",
+    "year": 2021,
+    "reduction_tons": 12.536506581131828,
+    "reduction_percent": 88.98270921981499,
+    "credits": 0.012536506581131828
+  },
+  {
+    "verified": true,
+    "country": "Malaysia",
+    "year": 2021,
+    "reduction_tons": 15.177287344815,
+    "reduction_percent": 5.595803750010454,
+    "credits": 0.015177287344814999
+  },
+  {
+    "verified": true,
+    "country": "Malta",
+    "year": 2021,
+    "reduction_tons": 12.645396023349003,
+    "reduction_percent": 88.00133617824892,
+    "credits": 0.012645396023349003
+  },
+  {
+    "verified": true,
+    "country": "Montenegro",
+    "year": 1991,
+    "reduction_tons": 12.95920800392981,
+    "reduction_percent": 90.53362143114886,
+    "credits": 0.01295920800392981
+  },
+  {
+    "verified": true,
+    "country": "Mozambique",
+    "year": 2021,
+    "reduction_tons": 7.1719139508586425,
+    "reduction_percent": 50.05480463460743,
+    "credits": 0.007171913950858642
+  },
+  {
+    "verified": true,
+    "country": "Namibia",
+    "year": 2021,
+    "reduction_tons": 11.539587277022257,
+    "reduction_percent": 74.18852796980923,
+    "credits": 0.011539587277022256
+  },
+  {
+    "verified": true,
+    "country": "Nepal",
+    "year": 2021,
+    "reduction_tons": 8.113396176591163,
+    "reduction_percent": 36.40504153711191,
+    "credits": 0.008113396176591164
+  },
+  {
+    "verified": true,
+    "country": "New Caledonia",
+    "year": 2021,
+    "reduction_tons": 12.581817563451933,
+    "reduction_percent": 69.59704908707731,
+    "credits": 0.012581817563451933
+  },
+  {
+    "verified": true,
+    "country": "Niger",
+    "year": 2021,
+    "reduction_tons": 11.362867749442932,
+    "reduction_percent": 80.80683430452595,
+    "credits": 0.011362867749442932
+  },
+  {
+    "verified": true,
+    "country": "Panama",
+    "year": 2021,
+    "reduction_tons": 4.9402596878151535,
+    "reduction_percent": 27.488831294395016,
+    "credits": 0.004940259687815154
+  },
+  {
+    "verified": true,
+    "country": "Papua New Guinea",
+    "year": 2021,
+    "reduction_tons": 9.970424029563103,
+    "reduction_percent": 53.95257220591565,
+    "credits": 0.009970424029563104
+  },
+  {
+    "verified": true,
+    "country": "Paraguay",
+    "year": 2021,
+    "reduction_tons": 9.284212628442395,
+    "reduction_percent": 51.98101013058777,
+    "credits": 0.009284212628442395
+  },
+  {
+    "verified": true,
+    "country": "Cameroon",
+    "year": 2021,
+    "reduction_tons": 9.189098528053014,
+    "reduction_percent": 49.707391449401165,
+    "credits": 0.009189098528053014
+  },
+  {
+    "verified": true,
+    "country": "Moldova",
+    "year": 2021,
+    "reduction_tons": 8.558803090688912,
+    "reduction_percent": 60.4421882191061,
+    "credits": 0.008558803090688911
+  },
+  {
+    "verified": true,
+    "country": "Sudan",
+    "year": 2021,
+    "reduction_tons": 7.018697018671951,
+    "reduction_percent": 25.015928388701468,
+    "credits": 0.00701869701867195
+  },
+  {
+    "verified": true,
+    "country": "Rwanda",
+    "year": 2021,
+    "reduction_tons": 10.348123938831092,
+    "reduction_percent": 85.50291763338802,
+    "credits": 0.010348123938831092
+  },
+  {
+    "verified": true,
+    "country": "Senegal",
+    "year": 2021,
+    "reduction_tons": 5.32811345245379,
+    "reduction_percent": 28.15231348433625,
+    "credits": 0.00532811345245379
+  },
+  {
+    "verified": true,
+    "country": "Serbia",
+    "year": 2021,
+    "reduction_tons": 8.55713723537292,
+    "reduction_percent": 21.70423194866773,
+    "credits": 0.00855713723537292
+  },
+  {
+    "verified": true,
+    "country": "Slovenia",
+    "year": 2021,
+    "reduction_tons": 4.558497455043009,
+    "reduction_percent": 26.645682901713304,
+    "credits": 0.004558497455043008
+  },
+  {
+    "verified": true,
+    "country": "South Africa",
+    "year": 2021,
+    "reduction_tons": 25.043339545369463,
+    "reduction_percent": 5.432721854226079,
+    "credits": 0.025043339545369463
+  },
+  {
+    "verified": true,
+    "country": "Sri Lanka",
+    "year": 2021,
+    "reduction_tons": 6.057959256904979,
+    "reduction_percent": 22.57158898505538,
+    "credits": 0.006057959256904979
+  },
+  {
+    "verified": true,
+    "country": "Suriname",
+    "year": 2021,
+    "reduction_tons": 12.615129792005819,
+    "reduction_percent": 81.87211105920228,
+    "credits": 0.01261512979200582
+  },
+  {
+    "verified": true,
+    "country": "Tajikistan",
+    "year": 2021,
+    "reduction_tons": 6.387067011331849,
+    "reduction_percent": 38.19222384704115,
+    "credits": 0.006387067011331849
+  },
+  {
+    "verified": true,
+    "country": "Thailand",
+    "year": 2021,
+    "reduction_tons": 16.36961904429228,
+    "reduction_percent": 5.551558038404397,
+    "credits": 0.01636961904429228
+  },
+  {
+    "verified": true,
+    "country": "Togo",
+    "year": 2021,
+    "reduction_tons": 12.757530713147089,
+    "reduction_percent": 84.48947227310003,
+    "credits": 0.01275753071314709
+  },
+  {
+    "verified": true,
+    "country": "Trinidad and Tobago",
+    "year": 2021,
+    "reduction_tons": 2.083532050698331,
+    "reduction_percent": 5.453191873928576,
+    "credits": 0.002083532050698331
+  },
+  {
+    "verified": true,
+    "country": "Tanzania",
+    "year": 2021,
+    "reduction_tons": 5.43309879078706,
+    "reduction_percent": 29.380864316281546,
+    "credits": 0.00543309879078706
+  },
+  {
+    "verified": true,
+    "country": "Uruguay",
+    "year": 2021,
+    "reduction_tons": 8.001143729533858,
+    "reduction_percent": 54.28546842175671,
+    "credits": 0.008001143729533857
+  },
+  {
+    "verified": true,
+    "country": "Viet Nam",
+    "year": 2021,
+    "reduction_tons": 49.05776822334923,
+    "reduction_percent": 13.079579910781606,
+    "credits": 0.04905776822334923
+  },
+  {
+    "verified": true,
+    "country": "Yemen",
+    "year": 2021,
+    "reduction_tons": 4.897084148628517,
+    "reduction_percent": 28.186796492550425,
+    "credits": 0.004897084148628517
+  },
+  {
+    "verified": true,
+    "country": "Zambia",
+    "year": 2021,
+    "reduction_tons": 9.745223977572675,
+    "reduction_percent": 55.93822398078893,
+    "credits": 0.009745223977572675
+  },
+  {
+    "verified": true,
+    "country": "Zimbabwe",
+    "year": 2021,
+    "reduction_tons": 8.201067682353987,
+    "reduction_percent": 42.06283664975231,
+    "credits": 0.008201067682353987
+  }
+]
